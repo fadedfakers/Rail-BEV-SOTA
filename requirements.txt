@@ -1,0 +1,25 @@
+# Core Deep Learning Framework
+torch==1.13.1
+torchvision==0.14.1
+
+# OpenMMLab Ecosystem (Order matters: mmcv -> mmdet -> mmseg -> mmdet3d)
+# It is recommended to install these using openmim:
+# pip install openmim
+# mim install mmcv-full==1.7.0 mmdet==2.28.2 mmsegmentation==0.30.0 mmdet3d==1.0.0rc6
+mmcv-full==1.7.0
+mmdet==2.28.2
+mmsegmentation==0.30.0
+mmdet3d==1.0.0rc6
+
+# Data Processing & Visualization
+numpy==1.23.5
+scipy==1.10.1
+open3d==0.19.0
+opencv-python==4.13.0.92
+pillow==10.4.0
+tqdm==4.65.2
+
+# Utilities & Logging
+tensorboard==2.14.0
+yapf==0.32.0
+addict==2.4.0
